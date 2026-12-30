@@ -1,3 +1,10 @@
+2026.12.30, v12.7.1
+
+feature:
+- 1435465 superc8: eslint-plugin-putout v32.3.4
+- c0d7d2e superc8: @types/node v26.6.12
+- 57c8470 superc8: execa v10.2.1
+
 2026.05.16, v12.7.0
 
 feature:
