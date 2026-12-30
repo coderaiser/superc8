@@ -490,6 +490,7 @@ for (const mergeAsync of [false, true]) {
                 });
                 
                 // Bugs:
+                
                 //   closing '}' on `if` is not covered.
                 it('remaps classes', () => {
                     const {output} = spawnSync(nodePath, [
@@ -530,6 +531,7 @@ for (const mergeAsync of [false, true]) {
                 });
                 
                 // Bugs:
+                
                 //   string in `console.info` shown as uncovered branch.
                 it('remaps classes', () => {
                     const {output} = spawnSync(nodePath, [
