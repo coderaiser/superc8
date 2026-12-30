@@ -24,4 +24,8 @@ describe('source-map-from-file', () => {
         const sourceMap = getSourceMapFromFile('./test/fixtures/source-maps/inline.js');
         assert.strictEqual(sourceMap.version, 3);
     });
+    it('should ignore source maps with a remote url', () => {
+        const sourceMap = getSourceMapFromFile('./test/fixtures/source-maps/remote.js');
+        assert.strictEqual(sourceMap, null);
+    });
 });
